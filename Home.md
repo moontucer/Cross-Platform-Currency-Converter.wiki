@@ -15,15 +15,18 @@ Before you run the code [which basically is: clone the repository or download it
 <img width="365" alt="popup" src="https://user-images.githubusercontent.com/94244985/175918880-a5c7d776-d4a3-499b-b04c-f79cea8553b9.png">
 
 -   Signup:
+
 ![sign1](https://user-images.githubusercontent.com/94244985/175918458-34cf4835-79c9-4a77-b1e2-62ce3bf030e2.PNG)
 
 -   Login:
+
 ![login1](https://user-images.githubusercontent.com/94244985/175918537-2f225e1c-ec8a-4ce9-bfb0-6ae266b97422.PNG)
 
 -   Conversion [Android / iOS]:
 ![conversion](https://user-images.githubusercontent.com/94244985/175918964-e3aabb3c-9086-4d8b-9ca6-a2c6f049b1ca.png)
 
 -   Flags:
+
 ![flags](https://user-images.githubusercontent.com/94244985/175919031-7bda8e2f-0656-47df-8ce9-66422a093b9c.png)
 
 -   Variations [Android / iOS]:
