@@ -2,7 +2,7 @@ Welcome to the Cross-Platform-Currency-Converter: Currencia wiki!
 
 Before you run the code [which basically is: clone the repository or download it, then opening the wanted folder in VS Code having installed Flutter and Dart extensions along with Flutter SDK], here's the UI Mockup.
 
-### -   Logo:
+## -   Logo:
 
 <img width="335" alt="brand" src="https://user-images.githubusercontent.com/94244985/175921148-9d4f5f13-c0c1-41f3-80b7-ac4df7de6008.png">
 
