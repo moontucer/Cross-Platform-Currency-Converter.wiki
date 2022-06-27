@@ -1,9 +1,9 @@
-Welcome to the Cross-Platform-Currency-Converter wiki!
+Welcome to the Cross-Platform-Currency-Converter: Currencia wiki!
 
 Before you run the code [which basically is: clone the repository or download it, then opening the wanted folder in VS Code having installed Flutter and Dart extensions along with Flutter SDK], here's the UI Mockup.
 
 -   Logo:
-![cur](https://user-images.githubusercontent.com/94244985/175918203-1a8fd9d0-02df-4d28-9afb-69c7d8514e3f.png)
+<img width="335" alt="brand" src="https://user-images.githubusercontent.com/94244985/175921148-9d4f5f13-c0c1-41f3-80b7-ac4df7de6008.png">
 
 -   Wireframe:
 <img width="767" alt="mockup" src="https://user-images.githubusercontent.com/94244985/175918283-59c54f60-558c-436b-9468-ccc381e1c31d.png">
